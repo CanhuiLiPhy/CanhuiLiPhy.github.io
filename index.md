@@ -151,6 +151,7 @@ title: Home
     </div>
   </section>
 
+  {% if site.show_course_writing %}
   <section id="coursework" class="section-surface section-surface-accent">
     <div class="section-heading">
       <p class="section-kicker">Course Writing</p>
@@ -181,6 +182,7 @@ title: Home
       </a>
     </div>
   </section>
+  {% endif %}
 
   <section class="section-surface">
     <div class="section-heading">

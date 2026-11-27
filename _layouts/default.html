@@ -31,7 +31,9 @@
           <a href="{{ '/' | relative_url }}">Home</a>
           <a href="{{ '/' | relative_url }}#research">Research</a>
           <a href="{{ '/' | relative_url }}#projects">Projects</a>
+          {% if site.show_course_writing %}
           <a href="{{ '/' | relative_url }}#coursework">Coursework</a>
+          {% endif %}
         </nav>
       </div>
     </header>

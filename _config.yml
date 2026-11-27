@@ -1,6 +1,7 @@
 title: Canhui Li
 description: Physics undergraduate at Yuanpei College, Peking University working on Artificial Intelligence, condensed matter physics and STM/AFM instrumentation.
 show_downloads: false
+show_course_writing: false
 google_analytics:
 theme: jekyll-theme-architect
 remote_theme: pages-themes/architect@v0.2.0
